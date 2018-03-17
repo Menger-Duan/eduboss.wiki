@@ -98,9 +98,13 @@ pom.xml
 maven  settings.xml
 
 <server>
+
      <id>pom.xml里distributionManagement  id</id>
+
      <username>Sonatype网站的账号</username>
+
      <password>Sonatype网站的密码</password>
+
 </server>
 
 mvn clean deploy -P sonatype-oss-release -Darguments="gpg.passphrase=设置gpg设置密钥时候输入的Passphrase"

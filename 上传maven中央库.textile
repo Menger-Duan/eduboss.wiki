@@ -23,31 +23,51 @@ snapshot快照仓库和release公布仓库
 pom.xml
 
 <parent>
+
         <groupId>org.sonatype.oss</groupId>
+
         <artifactId>oss-parent</artifactId>
+
         <version>7</version>
+
 </parent>
 
 <licenses>
+
     <license>
+
         <name>The Apache Software License, Version 2.0</name>
+
         <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
+
         <distribution>repo</distribution>
+
     </license>
+
 </licenses>
  
 <scm>
+
     <url>https://github.com/397090770/flink-elasticsearch2-connector</url>
+
     <connection>git@github.com:397090770/flink-elasticsearch2-connector.git</connection>
+
     <developerConnection>https://www.iteblog.com</developerConnection>
+
 </scm>
  
 <developers>
+
     <developer>
+
         <name>iteblog</name>
+
         <email>wyphao.2007@163.com</email>
+
         <url>https://www.iteblog.com</url>
+
     </developer>
+
 </developers>
 
 <distributionManagement>

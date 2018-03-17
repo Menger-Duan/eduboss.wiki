@@ -21,6 +21,7 @@ gpg --keyserver hkp://subkeys.pgp.net --send-keys B15C5AA3
 xml修改
 snapshot快照仓库和release公布仓库
 pom.xml
+
 <parent>
         <groupId>org.sonatype.oss</groupId>
         <artifactId>oss-parent</artifactId>

@@ -17,7 +17,6 @@ gpg --list-keys
 上传到第三方的key验证库
 gpg --keyserver hkp://subkeys.pgp.net --send-keys B15C5AA3
 
-mvn clean deploy -P sonatype-oss-release -Darguments="gpg.passphrase=设置gpg设置密钥时候输入的Passphrase"
 
 xml修改
 snapshot快照仓库和release公布仓库
@@ -82,6 +81,9 @@ maven  settings.xml
      <username>Sonatype网站的账号</username>
      <password>Sonatype网站的密码</password>
 </server>
+
+mvn clean deploy -P sonatype-oss-release -Darguments="gpg.passphrase=设置gpg设置密钥时候输入的Passphrase"
+
 
 https://oss.sonatype.org/#stagingRepositories
 
